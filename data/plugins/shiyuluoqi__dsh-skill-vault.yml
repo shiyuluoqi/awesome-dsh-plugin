@@ -1,0 +1,6 @@
+url: https://github.com/shiyuluoqi/dsh-skill-vault
+name: shiyuluoqi/dsh-skill-vault
+category: skill
+description:
+  en: An extensible DSH skill vault with a sidebar task dialog that runs a chosen sub-skill and saves deliverables into a chosen folder.
+  zh: 可扩展的 DSH 技能库：在左侧栏任务对话框中选择子技能并直接发起任务，成果统一保存到指定文件夹。
